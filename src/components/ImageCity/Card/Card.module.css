@@ -72,6 +72,9 @@
 
 .change_board_button{
     display: flex;
+    flex: 1;
+    min-width: 0; /* prevents child elements from increasing width */
+    overflow: hidden;
     padding: 0px;
     align-items: center;    
     background: none;    
@@ -84,6 +87,12 @@
     font-family: "Saira Stencil", sans-serif;    
     font-weight: 600;  
     color: white;
+}
+
+.selected_board_text{
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;    
 }
 
 .like_wrapper{

@@ -20,7 +20,7 @@ export default function Card({imageUrl, onClick, boards, selectedBoard, setSelec
             <div className={`${styles.actions_container} ${showDropdown ? `${styles.expand}` : ''}`} onMouseDown={(e) => e.stopPropagation()}>   
                 <div className={styles.actions_wrapper}>                         
                     <button className={styles.change_board_button} onClick={() => setShowDropdown(prev => !prev)}>
-                        <span className={styles.default_text} style={{fontSize: '16px'}}>{selectedBoard}</span>
+                        <span className={`${styles.default_text} ${styles.selected_board_text}`} style={{fontSize: '16px'}}>{selectedBoard}</span>
                         <svg className={`${styles.arrow_down_icon} ${showDropdown ? `${styles.rotate}` : ''}`} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#9C5AC3">
                             <path d="M12,10.8L7.4,15.4L6,14l6-6l6,6l-1.4,1.4L12,10.8Z"/>
                         </svg>
