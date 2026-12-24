@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+.container{   
+    position: relative;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 15px;
+
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    gap: 13px;
+
+    width: 419px;
+    min-height: 73px;    
+    border: 1px solid rgba(232, 168, 255, 0.64);
+    border-radius: 10px;    
+}
+
+.wrapper{
+    display: flex;
+    gap: 13px;
+}
+
+.profilePicture{
+    width: 52px;
+    height: 52px;    
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.default_text {
+    display: block;
+    font-family: "Saira Semi Condensed", sans-serif;
+    font-weight: 600;
+    color: white;
+}
+
+.actions_wrapper{
+    display: flex;
+    align-items: center;
+    gap: 4px;  
+    padding-bottom: 2px;  
+}
+
+.button_default{
+    padding: 0;
+    cursor: pointer;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: transfrom 0.5s;
+}
+
+.button_default:hover{
+    transform: scale(1.2);
+}
+
+.actions_separator{
+    width: 16px;
+    height: 2px;
+    border-radius: 10px;
+    background-color: #B770E0;
+}
+
+.like_wrapper{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 13px;
+    align-items: center;
+}
+
+.arrow_icon{   
+    transform: none;
+    transition: transform 0.2s;
+}
+
+.arrow_icon.rotate{
+    transform: rotate(180deg);
+}
+
+
+/* CSS FOR REPLIES */
+
+.reply_container{
+    display: flex;
+    flex-direction: column;    
+    gap: 15px;
+    align-items: flex-start;
+
+    padding-left: 26px;    
+}
+
+.reply_wrapper{
+    display: flex;
+    gap: 11px;
+    align-items: flex-start;    
+}
+
+.reply_profilepicture{
+    width: 45px;
+    height: 45px;    
+    background-position: center;   
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.reply_likes_wrapper{
+    position: absolute;
+    right: 37px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

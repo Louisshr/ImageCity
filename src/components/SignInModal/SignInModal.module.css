@@ -1,0 +1,165 @@
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);   
+    display: flex;
+    justify-content: center; 
+}
+
+.modal_container{
+    opacity: 1;
+    position: relative;   
+    margin-top: 162px;
+    width: 325px;
+    height: 450px;
+    border: 4px solid #9C5AC3;
+    border-radius: 20px;
+    background-color: #140A24;
+    transform-style: preserve-3d;
+    transition: transform 0.75s cubic-bezier(0.4,0.15,0.2,1), height 0.3s cubic-bezier(0.4,0.15,0.2,1);
+}
+
+.modal_container.flip{
+    transform: rotateY(180deg);
+    height: 570px;
+    
+}
+
+.modal_content{
+    position: absolute;
+    display: flex;
+    flex-direction: column;    
+    padding-left: 36px;
+    padding-top: 53px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    overflow: hidden; 
+}
+
+.modal_content_back{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding-top: 53px;
+    padding-left: 36px;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.modal_title{
+    padding: 0;
+    margin: 0;
+    font-family: "Saira Stencil", sans-serif;    
+    font-size: 36px;   
+    color: #9C5AC3;  
+    font-weight: 700;   
+}
+
+.inputfield{
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.input_wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input_password_wrapper{
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+}
+
+.password_visibilty_toggle{
+    padding: 0;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: none;
+    right: 10px;
+}
+
+.input_styling{    
+    width: 253px;
+    height: 41px;
+    background-color: transparent;
+    color: #9C5AC3;
+    border: 2px solid #9C5AC3;
+    border-radius: 10px;
+    text-indent: 8px;
+}
+
+.input_wrapper > span{
+    font-family: "Saira Stencil", sans-serif;    
+    font-size: 13px;   
+    color: #9C5AC3;  
+    font-weight: 700;  
+    text-indent: 11px;
+}
+
+.submit_button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 26px;
+    width: 253px;
+    height: 41px;   
+    border: none;
+    border-radius: 10px;    
+}
+
+.enter_keypress_animation{
+    animation: downwardBounce 0.1s forwards;
+}
+
+.submit_button > span{
+    font-family: "Saira Stencil", sans-serif;    
+    font-size: 15px;  
+    color: #230A31;
+    font-weight: 700; 
+}
+
+@keyframes downwardBounce{
+    0% {}
+    50% {margin-top: 32px;}
+    100% {font-size: 26px;}
+}
+
+.form_submit_wrapper{
+    display: flex;
+    width: fit-content;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.register_button{
+    opacity: 1;
+    width: 253px;
+    height: 41px;   
+    background-color: rgb(156, 90, 195);
+    border: none;
+    border-radius: 10px; 
+    margin-top: 26px;
+    font-family: "Saira Stencil", sans-serif;
+    font-size: 15px;  
+    color: #230A31;
+    font-weight: 700; 
+    transition: all 0.1s ease;
+}
+
+.register_button.fadeout{
+    opacity: 0;
+}
+

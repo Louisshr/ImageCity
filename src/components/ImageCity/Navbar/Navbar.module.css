@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+
+.navbar_container{
+    position: fixed;      
+    display: flex;
+    align-items: center;
+    z-index: 9999;
+    width: 100%;    
+    top: 0px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+  }
+  
+.navbar_container.scrolled {
+    background: rgba(42, 19, 79, 0.9);
+}
+
+#logo{
+    font-family: "Saira Stencil", sans-serif;    
+    font-weight: 600;
+    color: #9C5AC3;   
+    margin-left: 47px;   
+    margin-bottom: 0px;   
+}
+
+.searchbar_container{
+    position: absolute;
+    width: 100%;
+    margin-top: 27px;
+    display: flex;
+    justify-content: center;
+}
+
+.search_form{
+    position: relative;
+    width: 302px;    
+    display: flex;
+    align-items: center;
+}
+
+.searchbar_input{  
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;     
+    width: 100%;
+    padding-left: 25px; 
+    padding-right: 50px;  
+
+    font-size: 20px;
+    font-family: "Saira Stencil", sans-serif;
+    font-weight: 600; 
+    letter-spacing: 2px;
+
+    color: #9C5AC3;
+    border-radius: 100px;
+    border: 2px solid #9C5AC3;     
+    background-color: transparent;
+}
+
+.search_button{
+    position: absolute;
+    left: 87%;
+    border: none;
+    background: none;
+    padding: 0px;
+}
+
+::placeholder{
+    color: #9C5AC3;
+}

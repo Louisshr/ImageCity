@@ -1,0 +1,23 @@
+.container{    
+    display: flex;
+    align-items: center;
+    width: 177px;
+    height: 25px;
+    border: 2px solid #9C5AC3;
+    border-radius: 7px;    
+    padding-left: 6px;
+}
+
+.img{
+    width: 19px;
+    animation: loading 2s steps(8, end) infinite;
+}
+
+@keyframes loading{
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(165px)
+    }
+}
