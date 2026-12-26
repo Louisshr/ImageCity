@@ -21,7 +21,7 @@
 
 
 .actions_container{
-    opacity: 1;
+    opacity: 0;
     transition: all 0.2s;
     position: absolute;   
     display: flex;

@@ -51,11 +51,12 @@ export default function ImagePreview({imageSrc, onClosed} : ImagePreviewProps){
     */
 
     function handleShowComments(){
-        if (!showComments){
-            setShowComments(true);
+        if (!showComments){         
+          setComments(oneCommentData);
+          setShowComments(true);
         }
         else{
-            setRunCloseCommentsAnimation(true);
+          setRunCloseCommentsAnimation(true);
         }
     }
 
@@ -175,12 +176,7 @@ export default function ImagePreview({imageSrc, onClosed} : ImagePreviewProps){
         return () => {
             document.removeEventListener('keydown', handleSpacebarPress);
         }       
-    },[showComments])     
-
-  /* Retrieve Comments. TODO: comments should only be loaded when user has clicked the comments-icon*/
-    useEffect(() => {
-      setComments(oneCommentData);
-    },[])
+    },[showComments])
 
     return(
         <div        

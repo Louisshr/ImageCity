@@ -64,6 +64,7 @@ export default function ImageCity() {
         // Calculate scrollbar width
         const scrollbarWidth: number = window.innerWidth - document.documentElement.clientWidth;
         originalPaddingRight = window.getComputedStyle(document.body).paddingRight;
+        console.log("scrollbarwidth: " + scrollbarWidth)
         
         // Add padding to body to prevent layout shift 
         // (the scrollbar has a width. Without this code, the content on the page moves slightly to the right when the scrollbar dissapears) 

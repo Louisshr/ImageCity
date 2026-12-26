@@ -30,11 +30,19 @@
     border-radius: 10px;
 }
 
-.default_text {
-    display: block;
+.default_text {   
     font-family: "Saira Semi Condensed", sans-serif;
-    font-weight: 600;
     color: white;
+}
+
+.username_text{
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.comment_text{
+    font-size: 15px;
+    font-weight: 500;
 }
 
 .actions_wrapper{

@@ -47,7 +47,7 @@ export default function Comments({comments, runCloseCommentsAnimation, handleClo
                         {/* THIS IS EACH INDIVIDUAL COMMENT */}
                         {/* {comments.slice(0, 4).map((c, i) => ( */}
                         {comments.map((c, i) => (
-                        <SingleComment key={i} profilePicture={c.profilePicture} comment={c.comment} numberOfReplies={c.numberOfReplies} likes={c.likes} replies={c.replies}/>
+                        <SingleComment key={i} commentItem={c}/>
                         ))}
 
                         
